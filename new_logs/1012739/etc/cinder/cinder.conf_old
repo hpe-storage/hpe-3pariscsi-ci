@@ -13,8 +13,8 @@ interface = public
 auth_type = password
 
 [DEFAULT]
-cinder_internal_tenant_user_id = 185be408a4464dddbb102886ecfa2f5b
-cinder_internal_tenant_project_id = b280de2749a24f82ad577760820dd6f9
+cinder_internal_tenant_user_id = 0ef4c1cf735349f7ad887792ac9627a0
+cinder_internal_tenant_project_id = b561f9d66abe40bd8a0826285b504320
 graceful_shutdown_timeout = 5
 glance_api_servers = http://10.201.9.223/image
 log_color = True
