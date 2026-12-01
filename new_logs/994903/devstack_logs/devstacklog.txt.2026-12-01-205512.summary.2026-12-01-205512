@@ -1,0 +1,24 @@
+2026-12-01 20:55:12.569 | stack.sh log /tmp/devstack_logs/devstacklog.txt.2026-12-01-205512
+2026-12-01 20:55:31.497 | Installing package prerequisites
+2026-12-01 20:58:54.264 | Starting RabbitMQ
+2026-12-01 20:59:19.346 | Installing OpenStack project source
+2026-12-01 21:05:07.168 | Installing Tempest
+2026-12-01 21:05:11.328 | Configuring and starting MySQL
+2026-12-01 21:05:27.216 | Starting Keystone
+2026-12-01 21:07:02.405 | Configuring Glance
+2026-12-01 21:07:02.655 | Configuring Neutron
+2026-12-01 21:07:54.277 | Configuring Cinder
+2026-12-01 21:07:54.467 | Configuring placement
+2026-12-01 21:08:17.113 | Configuring Nova
+2026-12-01 21:08:36.820 | Starting Nova API
+2026-12-01 21:08:42.757 | Starting OVN services
+2026-12-01 21:08:57.081 | Starting Neutron
+2026-12-01 21:09:06.004 | Starting Placement
+2026-12-01 21:09:12.452 | Creating initial neutron network elements
+2026-12-01 21:09:40.536 | Starting Nova
+2026-12-01 21:10:00.689 | Starting Cinder
+2026-12-01 21:10:14.750 | Starting Glance
+2026-12-01 21:10:20.341 | Uploading images
+2026-12-01 21:10:41.575 | Configuring lvm.conf global device filter
+2026-12-01 21:10:41.920 | set lvm.conf device global_filter to: global_filter = [ "a|loop0|", "r|.*|" ] # from devstack
+2026-12-01 21:10:42.623 | Initializing Tempest
